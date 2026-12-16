@@ -8,8 +8,8 @@ export const profile = {
   email: 'kabithasujatha@gmail.com', // Replace with your email address
   github: 'https://github.com/Kabitha2007', // Replace with your GitHub URL
   linkedin: 'https://linkedin.com/in/kabitha', // Replace with your LinkedIn URL
-  resume: '/Kabitha_P_Resume.docx',
-  photo: '/images/kabitha-profile.jpeg'
+  resume: `${import.meta.env.BASE_URL}Kabitha_P_Resume.docx`,
+  photo: `${import.meta.env.BASE_URL}images/kabitha-profile.jpeg`
 };
 
 export const skills = [
@@ -48,23 +48,35 @@ export const projects = [
   }
 ];
 
+
 export const gallery = [
-  { id: 1, title: 'My Profile', category: 'My Profile', description: 'A portrait from my personal collection.', image: '/images/kabitha-profile.jpeg' },
-  { id: 2, title: 'Technical Event Recognition', category: 'Technical Events', description: 'A memorable recognition moment at Sri Manakula Vinayagar Engineering College.', image: '/images/technical-event-award.webp' },
-  { id: 3, title: "DATASPHERE ’26 — Second Runner-Up", category: 'Achievements', description: 'Celebrating our team achievement at the 24-hour DATASPHERE datathon hosted by Sathyabama Institute of Science and Technology.', image: '/images/datasphere-runner-up.webp' },
-  { id: 4, title: 'Building at DATASPHERE ’26', category: 'Hackathons', description: 'Collaborating with teammates and developing our solution during the 24-hour datathon.', image: '/images/datasphere-hackathon-work.webp' }
+  {
+    id: 1,
+    title: 'My Profile',
+    category: 'My Profile',
+    description: 'A portrait from my personal collection.',
+    image: `${import.meta.env.BASE_URL}images/kabitha-profile.jpeg`
+  },
+  {
+    id: 2,
+    title: 'Technical Event Recognition',
+    category: 'Technical Events',
+    description: 'A memorable recognition moment at Sri Manakula Vinayagar Engineering College.',
+    image: `${import.meta.env.BASE_URL}images/technical-event-award.webp`
+  },
+  {
+    id: 3,
+    title: "DATASPHERE ’26 — Second Runner-Up",
+    category: 'Achievements',
+    description: 'Celebrating our team achievement at the 24-hour DATASPHERE datathon hosted by Sathyabama Institute of Science and Technology.',
+    image: `${import.meta.env.BASE_URL}images/datasphere-runner-up.webp`
+  },
+  {
+    id: 4,
+    title: 'Building at DATASPHERE ’26',
+    category: 'Hackathons',
+    description: 'Collaborating with teammates and developing our solution during the 24-hour datathon.',
+    image: `${import.meta.env.BASE_URL}images/datasphere-hackathon-work.webp`
+  }
 ];
 
-export const timeline = [
-  { date: 'Leadership', title: 'Hardware Club President', text: 'Taking responsibility, coordinating activities and encouraging collaboration among members.' },
-  { date: 'Hackathons', title: 'Collaborative Problem Solving', text: 'Working with teammates to understand real-world problems, shape ideas and build practical solutions.' },
-  { date: 'Technical Events', title: 'Event Organization & Participation', text: 'Contributing to technical events through planning, communication and active participation.' },
-  { date: 'Project Development', title: 'Building and Learning', text: 'Exploring AI and full-stack technologies while developing applications and strengthening engineering fundamentals.' }
-];
-
-export const achievements = [
-  { icon: 'trophy', title: "Second Runner-Up — DATASPHERE '26", detail: 'Sathyabama Institute of Science and Technology' },
-  { icon: 'medal', title: 'Hackathon Participation', detail: 'Turning ideas into prototypes through teamwork and rapid problem-solving.' },
-  { icon: 'sparkles', title: 'Technical Events', detail: 'Active participation in technical competitions and learning communities.' },
-  { icon: 'users', title: 'Leadership Activities', detail: 'Hardware Club President — coordination, ownership and collaboration.' }
-];
